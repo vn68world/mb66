@@ -1,0 +1,1 @@
+document.querySelector('.toggle')?.addEventListener('click',()=>{const n=document.querySelector('.nav');const o=n.classList.toggle('open');document.querySelector('.toggle').setAttribute('aria-expanded',o)})
